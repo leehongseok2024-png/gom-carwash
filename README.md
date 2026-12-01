@@ -1,0 +1,45 @@
+# 곰출장세차 픽업세차 디테일링 본점 — 홈페이지
+
+안양·군포·과천·의왕 24시 출장 & 픽업 디테일링 단일 랜딩페이지입니다.
+
+## 구성
+
+```
+(저장소 루트)
+├─ index.html          # 모든 마크업·스타일·스크립트 (외부 파일 의존 없음)
+├─ assets/             # 실제 시공 사진 (용량 최적화된 JPEG) + 스튜디오 연출 이미지
+│  ├─ hero-01.jpg          히어로 배경 (스튜디오 럭셔리 쿠페, 1600×900)
+│  ├─ ba-front-before.jpg  전면 비포 (실제 시공)
+│  ├─ ba-front-after.jpg   전면 애프터 (실제 시공)
+│  ├─ ba-rear-before.jpg   후면 비포 (실제 시공)
+│  ├─ ba-rear-after.jpg    후면 애프터 (실제 시공)
+│  ├─ detail-side.jpg      이용 안내 섹션 (스튜디오 디테일 클로즈업, 1000×1250)
+│  └─ og.jpg               SNS 공유용 이미지 (1200×630)
+```
+
+## 배포 주소
+
+**https://leehongseok2024-png.github.io/gom-carwash/**
+
+GitHub Pages(저장소 `leehongseok2024-png/gom-carwash`, `main` 브랜치 루트)로 배포됩니다.
+빌드 과정이 없어 `index.html`과 `assets/`를 그대로 올리면 반영됩니다(반영까지 1~2분).
+
+- 수정 후: 이 폴더에서 `git add -A && git commit -m "..." && git push`
+- 다른 호스팅: `index.html`과 `assets/`를 같은 경로에 업로드 (Netlify/Vercel은 폴더 드래그 앤 드롭)
+
+## 수정할 곳 (index.html)
+
+| 항목 | 위치 |
+|---|---|
+| 네이버 예약 링크 | `booking.naver.com/booking/6/bizes/1401728` (7곳) |
+| 전화번호 | `tel:010-5839-3017` / 표기 `010-5839-3017` |
+| 패키지·옵션 요금 | `<section id="packages">` |
+| 사진 교체 | `assets/`의 파일을 같은 이름으로 바꾸면 됩니다 (히어로 1600×900 · 이용 안내 1000×1250 · 비포·애프터 1400×1050, JPEG) |
+| 주소·운영시간 | `<section id="visit">` 및 하단 footer |
+
+## 참고
+
+- `hero-01.jpg`, `detail-side.jpg`, `og.jpg`는 스튜디오 조명으로 연출한 브랜드 이미지(AI 생성)입니다. **비포·애프터 4장만 실제 아반떼 시공 사진**이므로, 실제 시공 사례를 보여줘야 하는 자리에는 그 4장을 사용하세요.
+- 폰트(Pretendard, Noto Sans/Serif KR, Cormorant Garamond)는 CDN에서 불러옵니다. 네트워크가 없으면 시스템 폰트로 대체됩니다.
+- 비포/애프터 슬라이더는 마우스 드래그, 터치, 키보드(←/→, Home/End)로 조작할 수 있습니다.
+- 모바일 하단 고정 바(전화·예약)는 760px 이하에서 표시됩니다.
