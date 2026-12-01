@@ -6,8 +6,8 @@
 <title>곰출장세차 픽업세차 디테일링 본점 | 안양·군포·과천·의왕 24시 출장세차</title>
 <meta name="description" content="안양·군포·과천·의왕 24시간 출장세차 &amp; 픽업 디테일링. 이탈리아 라보코스메티카 3PH 정밀 케미컬, 워터리스 시공, 작업 전·후 사진 공유. 네이버 예약 010-5839-3017.">
 <meta name="theme-color" content="#09090B">
-<link rel="canonical" href="https://leehongseok2024-png.github.io/gom-carwash/">
 <meta name="robots" content="index, follow">
+<link rel="canonical" href="https://leehongseok2024-png.github.io/gom-carwash/">
 <meta name="google-site-verification" content="l4yfV4ckz5ANiMR3wCO4A5IwsVdCcZ6Tnhx2s3jNU1c" />
 <meta name="naver-site-verification" content="4d43bd1d073804083022527ec0d06dc0111b9877" />
 <meta property="og:type" content="website">
@@ -283,7 +283,65 @@ h2.title em{font-style:normal;color:var(--gold)}
 @keyframes slide{to{transform:translateX(-50%)}}
 
 /* =========================================================
-   5. STATEMENT
+   5. SHOWREEL (promo shorts)
+   ========================================================= */
+.showreel{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(62% 72% at 84% 46%,rgba(212,175,55,.085),transparent 70%),
+    linear-gradient(180deg,rgba(255,255,255,.016),transparent 42%);
+  border-bottom:1px solid rgba(255,255,255,.06);
+}
+.showreel .wrap{
+  display:grid;grid-template-columns:minmax(0,1fr) minmax(0,clamp(280px,30vw,368px));
+  align-items:center;column-gap:clamp(36px,6vw,88px);
+}
+.reel-copy{min-width:0}
+.reel-body{margin-top:clamp(26px,3vw,36px)}
+.reel-stage{position:relative;justify-self:end;width:100%;max-width:368px}
+.reel-topline{
+  display:flex;align-items:center;justify-content:space-between;gap:12px;
+  margin-bottom:14px;font-size:9.5px;letter-spacing:.26em;text-transform:uppercase;color:var(--gray-3);
+}
+.reel-topline i{display:inline-flex;align-items:center;gap:8px;font-style:normal;color:var(--gold)}
+.reel-topline i::before{content:"";width:5px;height:5px;border-radius:50%;background:var(--gold);box-shadow:0 0 8px rgba(212,175,55,.9)}
+.reel-frame{
+  position:relative;padding:9px;border:1px solid rgba(212,175,55,.36);border-radius:3px;
+  background:
+    linear-gradient(160deg,rgba(212,175,55,.13),rgba(255,255,255,.02) 46%,rgba(212,175,55,.07));
+  box-shadow:0 44px 90px -52px rgba(0,0,0,.95),0 0 70px -34px rgba(212,175,55,.4);
+  transition:border-color .6s,box-shadow .6s;
+}
+.reel-frame::before{
+  content:"";position:absolute;inset:3px;border:1px solid rgba(212,175,55,.15);border-radius:2px;
+  pointer-events:none;z-index:2;
+}
+.reel-frame video{
+  display:block;width:100%;height:auto;aspect-ratio:9/16;object-fit:cover;
+  background:#000;border-radius:2px;
+}
+.reel-frame:hover{border-color:rgba(212,175,55,.6);box-shadow:0 50px 100px -52px rgba(0,0,0,1),0 0 84px -32px rgba(212,175,55,.5)}
+.reel-cap{
+  display:flex;justify-content:space-between;gap:14px;margin-top:14px;
+  font-family:var(--serif);font-size:10px;letter-spacing:.24em;text-transform:uppercase;color:var(--gray-3);
+}
+.reel-cap span:last-child{color:rgba(212,175,55,.65)}
+.reel-list{margin-top:0;border-top:1px solid var(--line)}
+.reel-list li{display:flex;gap:16px;align-items:flex-start;padding:16px 0;border-bottom:1px solid var(--line)}
+.reel-list .rl-ico{
+  flex:none;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;margin-top:2px;
+  border:1px solid rgba(212,175,55,.32);background:rgba(212,175,55,.07);
+}
+.reel-list .rl-ico svg{width:12px;height:12px;stroke:var(--gold);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.reel-list b{display:block;font-family:var(--serif-kr);font-weight:400;font-size:14.5px;color:var(--white);line-height:1.6;letter-spacing:-.01em}
+.reel-list small{display:block;margin-top:4px;font-size:11.5px;color:var(--gray-3);letter-spacing:.01em;line-height:1.65}
+.reel-cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.reel-cta .btn{--bh:46px;padding:0 20px;font-size:12.5px}
+.reel-note{margin-top:16px;font-size:11px;color:var(--gray-3);letter-spacing:.04em;display:flex;align-items:center;gap:8px}
+.reel-note svg{width:13px;height:13px;stroke:var(--gold);fill:none;stroke-width:1.5;flex:none}
+
+/* =========================================================
+   6. STATEMENT
    ========================================================= */
 .statement{position:relative}
 .statement .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(36px,6vw,90px);align-items:start}
@@ -301,7 +359,7 @@ h2.title em{font-style:normal;color:var(--gold)}
 .stat-list span small{display:block;font-size:11px;color:var(--gray-3);letter-spacing:.01em;margin-top:4px;line-height:1.5}
 
 /* =========================================================
-   6. STRENGTHS
+   7. STRENGTHS
    ========================================================= */
 .strengths{background:
   radial-gradient(70% 60% at 50% 0%,rgba(212,175,55,.05),transparent 65%);
@@ -657,6 +715,13 @@ h2.title em{font-style:normal;color:var(--gold)}
   .options{grid-template-columns:1fr;gap:24px}
 }
 @media (max-width:900px){
+  .showreel .wrap{
+    grid-template-columns:1fr;row-gap:30px;
+  }
+  .reel-copy{display:contents}
+  .reel-head{order:1}
+  .reel-stage{order:2;justify-self:center;max-width:min(340px,78vw)}
+  .reel-body{order:3;max-width:640px;margin-top:0}
   .statement .wrap{grid-template-columns:1fr;gap:36px}
   .process .wrap{grid-template-columns:1fr;gap:36px}
   .process-visual{order:2;max-width:520px;margin-inline:auto;width:100%}
@@ -739,6 +804,15 @@ h2.title em{font-style:normal;color:var(--gold)}
   .info-list li{grid-template-columns:78px 1fr;gap:12px}
   .visit-card{padding:24px 22px}
 
+  .reel-stage{max-width:min(330px,86vw)}
+  .reel-frame{padding:7px}
+  .reel-topline{font-size:8.5px;letter-spacing:.2em;margin-bottom:10px}
+  .reel-cap{font-size:8.5px;letter-spacing:.18em;margin-top:11px}
+  .reel-list li{padding:14px 0;gap:13px}
+  .reel-list b{font-size:13.5px}
+  .reel-cta{margin-top:22px}
+  .reel-cta .btn{flex:1 1 auto;--bh:48px}
+
   .ftr-grid{grid-template-columns:1fr;gap:30px}
   .ftr-bottom{flex-direction:column;gap:8px}
   .float-bar{display:flex}
@@ -774,6 +848,7 @@ h2.title em{font-style:normal;color:var(--gold)}
     </a>
     <nav class="nav" aria-label="주메뉴">
       <a href="#strengths">브랜드</a>
+      <a href="#showreel">쇼릴</a>
       <a href="#beforeafter">비포 &amp; 애프터</a>
       <a href="#packages">패키지</a>
       <a href="#process">이용 안내</a>
@@ -789,10 +864,11 @@ h2.title em{font-style:normal;color:var(--gold)}
 
 <div class="drawer" id="drawer">
   <a href="#strengths"><small>01</small>브랜드</a>
-  <a href="#beforeafter"><small>02</small>비포 &amp; 애프터</a>
-  <a href="#packages"><small>03</small>패키지 &amp; 요금</a>
-  <a href="#process"><small>04</small>이용 안내</a>
-  <a href="#visit"><small>05</small>출장 지역</a>
+  <a href="#showreel"><small>02</small>쇼릴 영상</a>
+  <a href="#beforeafter"><small>03</small>비포 &amp; 애프터</a>
+  <a href="#packages"><small>04</small>패키지 &amp; 요금</a>
+  <a href="#process"><small>05</small>이용 안내</a>
+  <a href="#visit"><small>06</small>출장 지역</a>
   <div class="drawer-cta">
     <a class="btn btn-line" href="tel:010-5839-3017">전화 상담</a>
     <a class="btn btn-gold" href="https://booking.naver.com/booking/6/bizes/1401728" target="_blank" rel="noopener">네이버 예약</a>
@@ -841,6 +917,59 @@ h2.title em{font-style:normal;color:var(--gold)}
     <span>Labocosmetica 3PH</span><span>Premium Detailing Studio</span><span>Pick-up &amp; Delivery</span><span>Anyang · Gunpo · Gwacheon · Uiwang</span><span>24H Open</span><span>Waterless Care</span>
   </div>
 </div>
+
+<!-- ================= SHOWREEL ================= -->
+<section class="section showreel" id="showreel" aria-labelledby="reel-title">
+  <div class="wrap">
+    <div class="reel-copy">
+      <div class="reel-head reveal">
+        <p class="eyebrow">The Film</p>
+        <h2 class="title" id="reel-title">24초로 보는<br><em>곰출장세차의 기준</em></h2>
+        <p class="title-sub">편집 없이 담은 실제 현장의 작업 흐름과, 시공 전후의 도장면 변화를 24초 세로 영상 하나에 담았습니다.</p>
+      </div>
+
+      <div class="reel-body reveal reveal-d1">
+        <ul class="reel-list">
+        <li>
+          <span class="rl-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.6l4.4 4.4L19 6.6"/></svg></span>
+          <div><b>실제 시공 차량 4대의 비포 &amp; 애프터</b><small>벤츠 E400 · 제네시스 GV80 · 싼타페 · BMW 840d</small></div>
+        </li>
+        <li>
+          <span class="rl-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.6l4.4 4.4L19 6.6"/></svg></span>
+          <div><b>라보코스메티카 3PH 정밀 케미컬</b><small>도장면 · 유리 · 휠을 부위별로 나눈 이탈리아 프리미엄 케어</small></div>
+        </li>
+        <li>
+          <span class="rl-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.6l4.4 4.4L19 6.6"/></svg></span>
+          <div><b>24시 출장 &amp; 픽업 원스톱</b><small>야간·새벽 예약, 픽업 후 인도까지 한 번에</small></div>
+        </li>
+      </ul>
+      <div class="reel-cta">
+        <a class="btn btn-gold" href="https://booking.naver.com/booking/6/bizes/1401728" target="_blank" rel="noopener">
+          네이버 예약
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true" width="15" height="15"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <a class="btn btn-line" href="#packages">패키지 · 요금 보기</a>
+      </div>
+      <p class="reel-note">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5v5h3.4L12 18.4V5.6L7.4 9.5H4Z"/><path d="M15.6 9a4 4 0 0 1 0 6M18 6.6a7.4 7.4 0 0 1 0 10.8"/></svg>
+        재생 버튼을 누르면 현장 사운드와 함께 감상하실 수 있습니다.
+      </p>
+      </div>
+    </div>
+
+    <div class="reel-stage reveal reveal-d2">
+      <div class="reel-topline"><i>Promo Film</i><span>00:24 · 9:16</span></div>
+      <div class="reel-frame">
+        <video controls playsinline preload="metadata" poster="assets/promo-poster.jpg" width="1080" height="1920"
+               aria-label="곰출장세차 픽업세차 디테일링 본점 홍보 영상 — 실제 시공 차량 비포·애프터, 24초">
+          <source src="assets/promo-shorts.mp4" type="video/mp4">
+          브라우저가 동영상을 지원하지 않습니다. <a href="assets/promo-shorts.mp4">영상 파일 내려받기</a>
+        </video>
+      </div>
+      <p class="reel-cap"><span>Gom Detailing Studio</span><span>Anyang · 24H</span></p>
+    </div>
+  </div>
+</section>
 
 <!-- ================= STATEMENT ================= -->
 <section class="section statement" aria-labelledby="stmt-title">
@@ -1270,6 +1399,7 @@ h2.title em{font-style:normal;color:var(--gold)}
         <h4>Menu</h4>
         <ul>
           <li><a href="#beforeafter">비포 &amp; 애프터</a></li>
+          <li><a href="#showreel">홍보 영상</a></li>
           <li><a href="#packages">패키지 &amp; 요금</a></li>
           <li><a href="#process">이용 안내</a></li>
           <li><a href="https://booking.naver.com/booking/6/bizes/1401728" target="_blank" rel="noopener">네이버 예약</a></li>
@@ -1308,6 +1438,21 @@ h2.title em{font-style:normal;color:var(--gold)}
   "areaServed":["안양","군포","과천","의왕"],
   "openingHoursSpecification":{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"00:00","closes":"23:59"},
   "potentialAction":{"@type":"ReserveAction","target":"https://booking.naver.com/booking/6/bizes/1401728"}
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"VideoObject",
+  "name":"곰출장세차 홍보 영상 — 실제 시공 비포 & 애프터 24초",
+  "description":"벤츠 E400·제네시스 GV80·싼타페·BMW 840d 실제 시공 차량의 비포·애프터와 라보코스메티카 3PH 시공 과정을 담은 세로형 숏츠 영상.",
+  "thumbnailUrl":"https://leehongseok2024-png.github.io/gom-carwash/assets/promo-poster.jpg",
+  "contentUrl":"https://leehongseok2024-png.github.io/gom-carwash/assets/promo-shorts.mp4",
+  "uploadDate":"2026-12-02",
+  "duration":"PT24S",
+  "width":1080,
+  "height":1920
 }
 </script>
 

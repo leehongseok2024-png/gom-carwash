@@ -18,6 +18,8 @@
 │  ├─ ba-620dgt-*.jpg      BMW 620d GT 후면 비포·애프터 (실제 시공, 966×725)
 │  ├─ ba-e400-*.jpg        벤츠 E400 카브리올레 휠 비포·애프터 (실제 시공, 966×725)
 │  ├─ detail-side.jpg      이용 안내 섹션 (스튜디오 디테일 클로즈업, 1000×1250)
+│  ├─ promo-shorts.mp4     홍보 숏츠 영상 (1080×1920 세로, 24초, H.264/AAC, 약 13MB)
+│  ├─ promo-poster.jpg     숏츠 포스터 = 영상 인트로 프레임 (1080×1920)
 │  └─ og.jpg               SNS 공유용 이미지 (1200×630)
 ```
 
@@ -47,3 +49,4 @@ GitHub Pages(저장소 `leehongseok2024-png/gom-carwash`, `main` 브랜치 루�
 - 폰트(Pretendard, Noto Sans/Serif KR, Cormorant Garamond)는 CDN에서 불러옵니다. 네트워크가 없으면 시스템 폰트로 대체됩니다.
 - 비포/애프터 슬라이더는 마우스 드래그, 터치, 키보드(←/→, Home/End)로 조작할 수 있습니다.
 - 모바일 하단 고정 바(전화·예약)는 760px 이하에서 표시됩니다.
+- 홍보 숏츠 영상은 `<section id="showreel">`에 네이티브 플레이어(controls, playsinline, preload="metadata")로 들어가 있습니다. 음소거를 강제하지 않아 재생 버튼을 누르면 소리와 함께 재생됩니다. 영상을 교체할 때는 `assets/promo-shorts.mp4`와 포스터 `assets/promo-poster.jpg`를 같은 이름으로 바꾸면 됩니다(세로 9:16 권장).
