@@ -411,6 +411,25 @@ h2.title em{font-style:normal;color:var(--gold)}
 .pair-item figcaption b{font-family:var(--serif);font-weight:400;font-size:10px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold-2)}
 .pair-item--after{border-color:rgba(212,175,55,.22)}
 
+/* gallery — work archive (blog curated) */
+.ba-gallery{display:grid;grid-template-columns:1fr 1fr;gap:clamp(14px,1.6vw,20px);margin-top:22px}
+.ba-card{
+  display:flex;flex-direction:column;overflow:hidden;border-radius:2px;
+  border:1px solid rgba(255,255,255,.08);
+  background:linear-gradient(170deg,rgba(255,255,255,.035),rgba(255,255,255,.008));
+  transition:border-color .5s,transform .6s var(--ease),box-shadow .6s;
+}
+.ba-card:hover{border-color:rgba(212,175,55,.26);transform:translateY(-3px);box-shadow:0 30px 70px -46px #000}
+.ba-card .cmp{aspect-ratio:4/3;border:0;border-bottom:1px solid rgba(255,255,255,.07);border-radius:0;box-shadow:none}
+.ba-card .cmp-tag{top:12px;font-size:9px;letter-spacing:.22em;padding:5px 10px}
+.ba-card .cmp-tag--l{left:12px}
+.ba-card .cmp-tag--r{right:12px}
+.ba-card .cmp-knob{width:44px;height:44px}
+.ba-cap{display:flex;align-items:flex-start;justify-content:space-between;gap:14px;padding:16px 18px 18px}
+.ba-cap b{display:block;font-family:var(--serif-kr);font-weight:400;font-size:15.5px;color:var(--white);letter-spacing:-.01em;line-height:1.5}
+.ba-cap div span{display:block;margin-top:5px;font-size:11.5px;line-height:1.7;color:var(--gray-2)}
+.ba-cap-tag{flex:none;font-family:var(--serif);font-size:9.5px;letter-spacing:.22em;text-transform:uppercase;color:rgba(212,175,55,.78);padding-top:5px;white-space:nowrap}
+
 /* =========================================================
    8. PACKAGES
    ========================================================= */
@@ -700,6 +719,11 @@ h2.title em{font-style:normal;color:var(--gold)}
   .cmp-knob{width:46px;height:46px}
   .cmp-tag{font-size:9px;padding:5px 10px;top:12px}
   .cmp-tag--l{left:12px}.cmp-tag--r{right:12px}
+  .ba-gallery{grid-template-columns:1fr;gap:12px;margin-top:16px}
+  .ba-card .cmp{aspect-ratio:4/3}
+  .ba-cap{padding:14px 16px 16px}
+  .ba-cap b{font-size:14.5px}
+  .ba-cap div span{font-size:11px}
   .cmp-hint{display:none}
   .pair{gap:8px;margin-top:14px}
   .pair-item figcaption{font-size:10px;padding:32px 12px 11px}
@@ -883,7 +907,7 @@ h2.title em{font-style:normal;color:var(--gold)}
       <div class="sec-head reveal" style="margin-bottom:0">
         <p class="eyebrow">Before &amp; After</p>
         <h2 class="title" id="ba-title">반사선이 달라지면,<br>차가 달라집니다</h2>
-        <p class="title-sub">안양 현대 아반떼 프리미엄 패키지 실제 시공 사진입니다. 아래 슬라이더를 좌우로 움직여 전면의 변화를 직접 확인해 보세요.</p>
+        <p class="title-sub">현대 아반떼 프리미엄 패키지를 비롯해 안양·군포·과천 출장·픽업으로 진행한 실시공 사진입니다. 슬라이더를 좌우로 움직여 시공 전후를 비교해 보세요.</p>
       </div>
       <p class="ba-note reveal reveal-d1">Hyundai Avante · Premium</p>
     </div>
@@ -922,6 +946,101 @@ h2.title em{font-style:normal;color:var(--gold)}
         <img src="assets/ba-rear-after.jpg" alt="시공 후 후면, 정돈된 레터링과 범퍼" width="1400" height="1050" loading="lazy" decoding="async">
         <figcaption><span>후면 · 시공 후</span><b>After</b></figcaption>
       </figure>
+    </div>
+
+    <div class="pair-head ba-gallery-head reveal">
+      <h3>출장·픽업 실시공 — <em>4대</em></h3>
+      <p>안양·군포·과천에서 진행한 출장·픽업 세차 기록입니다. 카드의 슬라이더를 좌우로 움직여 시공 전후를 비교해 보세요.</p>
+    </div>
+    <div class="ba-gallery reveal reveal-d1">
+      <article class="ba-card">
+        <div class="cmp" role="slider" tabindex="0" aria-label="제네시스 GV80 휠 비포·애프터 비교 슬라이더" aria-orientation="horizontal" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" aria-valuetext="비포 50퍼센트">
+          <img class="cmp-after" src="assets/ba-gv80-after.jpg" alt="시공 후 광택이 살아난 제네시스 GV80 휠과 타이어" width="966" height="725" loading="lazy" decoding="async">
+          <div class="cmp-before">
+            <img src="assets/ba-gv80-before.jpg" alt="시공 전 제네시스 GV80 휠, 휠 안쪽에 남은 브레이크 분진과 클리닝 폼" width="966" height="725" loading="lazy" decoding="async">
+          </div>
+          <span class="cmp-tag cmp-tag--l">Before</span>
+          <span class="cmp-tag cmp-tag--r">After</span>
+          <div class="cmp-handle">
+            <span class="cmp-knob">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 7 4.5 12 9 17M15 7l4.5 5L15 17"/></svg>
+            </span>
+          </div>
+        </div>
+        <div class="ba-cap">
+          <div>
+            <b>제네시스 GV80</b>
+            <span>휠 브레이크 분진 제거 · 안양 픽업</span>
+          </div>
+          <span class="ba-cap-tag">Wheel Detail</span>
+        </div>
+      </article>
+      <article class="ba-card">
+        <div class="cmp" role="slider" tabindex="0" aria-label="BMW X5 전면 비포·애프터 비교 슬라이더" aria-orientation="horizontal" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" aria-valuetext="비포 50퍼센트">
+          <img class="cmp-after" src="assets/ba-x5-after.jpg" alt="시공 후 BMW X5 전면, 정돈된 반사와 그릴" width="966" height="725" loading="lazy" decoding="async">
+          <div class="cmp-before">
+            <img src="assets/ba-x5-before.jpg" alt="시공 전 BMW X5 전면, 보닛의 물때와 그릴 오염" width="966" height="725" loading="lazy" decoding="async">
+          </div>
+          <span class="cmp-tag cmp-tag--l">Before</span>
+          <span class="cmp-tag cmp-tag--r">After</span>
+          <div class="cmp-handle">
+            <span class="cmp-knob">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 7 4.5 12 9 17M15 7l4.5 5L15 17"/></svg>
+            </span>
+          </div>
+        </div>
+        <div class="ba-cap">
+          <div>
+            <b>BMW X5</b>
+            <span>전면 도장면 광택 복원 · 군포 출장</span>
+          </div>
+          <span class="ba-cap-tag">Front</span>
+        </div>
+      </article>
+      <article class="ba-card">
+        <div class="cmp" role="slider" tabindex="0" aria-label="BMW 620d GT 후면 비포·애프터 비교 슬라이더" aria-orientation="horizontal" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" aria-valuetext="비포 50퍼센트">
+          <img class="cmp-after" src="assets/ba-620dgt-after.jpg" alt="시공 후 BMW 620d GT 후면, 정돈된 광택" width="966" height="725" loading="lazy" decoding="async">
+          <div class="cmp-before">
+            <img src="assets/ba-620dgt-before.jpg" alt="시공 전 BMW 620d GT 후면, 테일램프 아래 남은 물때" width="966" height="725" loading="lazy" decoding="async">
+          </div>
+          <span class="cmp-tag cmp-tag--l">Before</span>
+          <span class="cmp-tag cmp-tag--r">After</span>
+          <div class="cmp-handle">
+            <span class="cmp-knob">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 7 4.5 12 9 17M15 7l4.5 5L15 17"/></svg>
+            </span>
+          </div>
+        </div>
+        <div class="ba-cap">
+          <div>
+            <b>BMW 620d GT</b>
+            <span>블랙 도장면 유막·물때 정리 · 안양 픽업</span>
+          </div>
+          <span class="ba-cap-tag">Rear</span>
+        </div>
+      </article>
+      <article class="ba-card">
+        <div class="cmp" role="slider" tabindex="0" aria-label="벤츠 E400 카브리올레 휠 비포·애프터 비교 슬라이더" aria-orientation="horizontal" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" aria-valuetext="비포 50퍼센트">
+          <img class="cmp-after" src="assets/ba-e400-after.jpg" alt="시공 후 광택이 살아난 벤츠 E400 멀티스포크 휠" width="966" height="725" loading="lazy" decoding="async">
+          <div class="cmp-before">
+            <img src="assets/ba-e400-before.jpg" alt="시공 전 벤츠 E400 멀티스포크 휠, 브레이크 분진과 클리닝 폼" width="966" height="725" loading="lazy" decoding="async">
+          </div>
+          <span class="cmp-tag cmp-tag--l">Before</span>
+          <span class="cmp-tag cmp-tag--r">After</span>
+          <div class="cmp-handle">
+            <span class="cmp-knob">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 7 4.5 12 9 17M15 7l4.5 5L15 17"/></svg>
+            </span>
+          </div>
+        </div>
+        <div class="ba-cap">
+          <div>
+            <b>벤츠 E400 카브리올레</b>
+            <span>휠 세정 전후 · 과천 출장</span>
+          </div>
+          <span class="ba-cap-tag">Wheel Detail</span>
+        </div>
+      </article>
     </div>
   </div>
 </section>
@@ -1237,52 +1356,53 @@ h2.title em{font-style:normal;color:var(--gold)}
     reveals.forEach(function(el){ el.classList.add('is-in'); });
   }
 
-  /* ---------- before / after ---------- */
-  var cmp = document.getElementById('cmp');
-  var beforeWrap = document.getElementById('cmpBeforeWrap');
-  var handle = document.getElementById('cmpHandle');
-  var pct = 50;
-  var touched = false;
+  /* ---------- before / after (every comparison slider) ---------- */
+  function initCmp(cmp){
+    var beforeWrap = cmp.querySelector('.cmp-before');
+    var handle = cmp.querySelector('.cmp-handle');
+    if (!beforeWrap || !handle) return;
+    var pct = 50, touched = false, dragging = false;
 
-  function setPct(v, fromUser){
-    pct = Math.max(0, Math.min(100, v));
-    var t = (touched || fromUser) ? pct : 50;
-    beforeWrap.style.clipPath = 'inset(0 ' + (100 - t) + '% 0 0)';
-    handle.style.left = t + '%';
-    cmp.setAttribute('aria-valuenow', Math.round(t));
-    cmp.setAttribute('aria-valuetext', '비포 ' + Math.round(t) + '퍼센트');
+    function setPct(v, fromUser){
+      pct = Math.max(0, Math.min(100, v));
+      var t = (touched || fromUser) ? pct : 50;
+      beforeWrap.style.clipPath = 'inset(0 ' + (100 - t) + '% 0 0)';
+      handle.style.left = t + '%';
+      cmp.setAttribute('aria-valuenow', Math.round(t));
+      cmp.setAttribute('aria-valuetext', '비포 ' + Math.round(t) + '퍼센트');
+    }
+    setPct(50);
+
+    function posFromEvent(e){
+      var r = cmp.getBoundingClientRect();
+      var x = (e.touches ? e.touches[0].clientX : e.clientX) - r.left;
+      return (x / r.width) * 100;
+    }
+    function markTouched(){
+      if (!touched){ touched = true; cmp.classList.add('is-touched'); }
+    }
+    function start(e){
+      dragging = true; markTouched();
+      if (cmp.setPointerCapture) { try { cmp.setPointerCapture(e.pointerId); } catch(err){} }
+      setPct(posFromEvent(e), true);
+    }
+    function move(e){ if (dragging) setPct(posFromEvent(e), true); }
+    function stop(){ dragging = false; }
+
+    cmp.addEventListener('pointerdown', start);
+    cmp.addEventListener('pointermove', move);
+    window.addEventListener('pointerup', stop);
+    window.addEventListener('pointercancel', stop);
+
+    cmp.addEventListener('keydown', function(e){
+      var step = e.shiftKey ? 10 : 4;
+      if (e.key === 'ArrowLeft' || e.key === 'ArrowDown'){ e.preventDefault(); markTouched(); setPct(pct - step, true); }
+      else if (e.key === 'ArrowRight' || e.key === 'ArrowUp'){ e.preventDefault(); markTouched(); setPct(pct + step, true); }
+      else if (e.key === 'Home'){ e.preventDefault(); markTouched(); setPct(0, true); }
+      else if (e.key === 'End'){ e.preventDefault(); markTouched(); setPct(100, true); }
+    });
   }
-  setPct(50);
-
-  function posFromEvent(e){
-    var r = cmp.getBoundingClientRect();
-    var x = (e.touches ? e.touches[0].clientX : e.clientX) - r.left;
-    return (x / r.width) * 100;
-  }
-  function markTouched(){
-    if (!touched){ touched = true; cmp.classList.add('is-touched'); }
-  }
-
-  var dragging = false;
-  cmp.addEventListener('pointerdown', function(e){
-    dragging = true; markTouched();
-    if (cmp.setPointerCapture) { try { cmp.setPointerCapture(e.pointerId); } catch(err){} }
-    setPct(posFromEvent(e), true);
-  });
-  cmp.addEventListener('pointermove', function(e){
-    if (!dragging) return;
-    setPct(posFromEvent(e), true);
-  });
-  window.addEventListener('pointerup', function(){ dragging = false; });
-  window.addEventListener('pointercancel', function(){ dragging = false; });
-
-  cmp.addEventListener('keydown', function(e){
-    var step = e.shiftKey ? 10 : 4;
-    if (e.key === 'ArrowLeft' || e.key === 'ArrowDown'){ e.preventDefault(); markTouched(); setPct(pct - step, true); }
-    else if (e.key === 'ArrowRight' || e.key === 'ArrowUp'){ e.preventDefault(); markTouched(); setPct(pct + step, true); }
-    else if (e.key === 'Home'){ e.preventDefault(); markTouched(); setPct(0, true); }
-    else if (e.key === 'End'){ e.preventDefault(); markTouched(); setPct(100, true); }
-  });
+  Array.prototype.forEach.call(document.querySelectorAll('.cmp'), initCmp);
 
   /* tabs */
 
