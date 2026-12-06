@@ -478,6 +478,12 @@ h2.title em{font-style:normal;color:var(--gold)}
 }
 .pair-item figcaption b{font-family:var(--serif);font-weight:400;font-size:10px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold-2)}
 .pair-item--after{border-color:rgba(212,175,55,.22)}
+/* wide feature shot */
+.ba-wide{position:relative;overflow:hidden;margin-top:clamp(10px,1.4vw,16px);border:1px solid rgba(212,175,55,.22);border-radius:2px;background:#0c0c0f}
+.ba-wide img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;filter:brightness(.98);transition:transform 1.6s var(--ease),filter .7s}
+.ba-wide:hover img{transform:scale(1.02);filter:brightness(1.04)}
+.ba-wide figcaption{position:absolute;left:0;right:0;bottom:0;padding:56px 18px 15px;background:linear-gradient(180deg,transparent,rgba(9,9,11,.92));display:flex;align-items:baseline;justify-content:space-between;gap:10px;font-size:11.5px;color:var(--gray-2);letter-spacing:.02em}
+.ba-wide figcaption b{font-family:var(--serif);font-weight:400;font-size:10px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold-2);white-space:nowrap}
 
 /* gallery — work archive (blog curated) */
 .ba-gallery{display:grid;grid-template-columns:1fr 1fr;gap:clamp(14px,1.6vw,20px);margin-top:22px}
@@ -807,6 +813,8 @@ h2.title em{font-style:normal;color:var(--gold)}
   .ba-cap b{font-size:14.5px}
   .ba-cap div span{font-size:11px}
   .cmp-hint{display:none}
+  .ba-wide figcaption{padding:40px 12px 11px;font-size:10px}
+  .ba-wide figcaption b{font-size:8.5px;letter-spacing:.18em}
   .pair{gap:8px;margin-top:14px}
   .pair-item figcaption{font-size:10px;padding:32px 12px 11px}
   .pair-item figcaption b{font-size:8.5px;letter-spacing:.18em}
@@ -1057,7 +1065,7 @@ h2.title em{font-style:normal;color:var(--gold)}
       <div class="sec-head reveal" style="margin-bottom:0">
         <p class="eyebrow">Before &amp; After</p>
         <h2 class="title" id="ba-title">반사선이 달라지면,<br>차가 달라집니다</h2>
-        <p class="title-sub">쉐보레 트랙스 크로스오버 액티브 유리막 코팅, BMW 420i 그란쿠페 픽업세차 프리미엄, 테슬라 모델 3 픽업 딜리버리, 현대 아반떼 프리미엄 패키지를 비롯해 안양·군포·과천 출장·픽업으로 진행한 실시공 사진입니다. 슬라이더를 좌우로 움직여 시공 전후를 비교해 보세요.</p>
+        <p class="title-sub">제네시스 G90 안양 프리미엄 패키지·도장면 발수코팅, 쉐보레 트랙스 크로스오버 액티브 유리막 코팅, BMW 420i 그란쿠페 픽업세차 프리미엄, 테슬라 모델 3 픽업 딜리버리, 현대 아반떼 프리미엄 패키지를 비롯해 안양·군포·과천 출장·픽업으로 진행한 실시공 사진입니다. 슬라이더를 좌우로 움직여 시공 전후를 비교해 보세요.</p>
       </div>
       <p class="ba-note reveal reveal-d1">현대 아반떼 · 안양 프리미엄</p>
     </div>
@@ -1097,6 +1105,25 @@ h2.title em{font-style:normal;color:var(--gold)}
         <figcaption><span>후면 · 시공 후</span><b>After</b></figcaption>
       </figure>
     </div>
+
+    <div class="pair-head reveal">
+      <h3>제네시스 G90 — <em>도장면 발수코팅</em></h3>
+      <p>안양에서 픽업해 프리미엄 패키지와 도장면 발수코팅까지 진행한 제네시스 G90입니다. 입고 당시 보닛에 앉아 있던 물때를 고압수로 불려내고, 발수막을 올린 뒤 같은 도장면을 다시 담았습니다.</p>
+    </div>
+    <div class="pair reveal reveal-d1">
+      <figure class="pair-item">
+        <img src="assets/ba-g90-before.jpg" alt="픽업 입고 당시 보닛에 물때와 미세 먼지가 앉은 제네시스 G90 전면" width="1200" height="900" loading="lazy" decoding="async">
+        <figcaption><span>제네시스 G90 · 시공 전</span><b>Before</b></figcaption>
+      </figure>
+      <figure class="pair-item pair-item--after">
+        <img src="assets/ba-g90-after.jpg" alt="프리미엄 패키지와 도장면 발수코팅 후 노을이 그대로 반사되는 제네시스 G90 전면 3/4" width="1200" height="900" loading="lazy" decoding="async">
+        <figcaption><span>제네시스 G90 · 시공 후</span><b>After</b></figcaption>
+      </figure>
+    </div>
+    <figure class="ba-wide reveal">
+      <img src="assets/g90-bonnet.jpg" alt="도장면 발수코팅 후 제네시스 G90 보닛에 비친 빌딩과 하늘, 물방울이 구슬처럼 맺힌 면" width="1600" height="900" loading="lazy" decoding="async">
+      <figcaption><span>발수코팅 후 보닛 반사 — 간판과 하늘이 그대로 비치고, 물은 구슬처럼 맺혀 굴러떨어집니다</span><b>G90 Bonnet</b></figcaption>
+    </figure>
 
     <div class="pair-head ba-gallery-head reveal">
       <h3>출장·픽업 실시공 — <em>7대</em></h3>
