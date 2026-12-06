@@ -20,6 +20,7 @@
 │  ├─ detail-side.jpg      이용 안내 섹션 (스튜디오 디테일 클로즈업, 1000×1250)
 │  ├─ brand-film-v2.mp4    브랜드 필름 v2 (1080×1920 세로, 39초, H.264/AAC, 약 13MB, faststart)
 │  ├─ brand-film-v2-poster.jpg  브랜드 필름 포스터 = AFTER 장면 (1080×1920)
+│  ├─ brand-film-v2-cover-4x5.jpg  브랜드 필름 SNS 커버 (1080×1350, 페이지에는 미표시·인스타/클립 공용 보관)
 │  ├─ promo-shorts.mp4     이전 홍보 숏츠 v1 (1080×1920, 24초, 약 13MB — 현재 미사용·보관용)
 │  ├─ promo-poster.jpg     이전 숏츠 v1 포스터 (1080×1920)
 │  └─ og.jpg               SNS 공유용 이미지 (1200×630)
