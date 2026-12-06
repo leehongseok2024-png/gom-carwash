@@ -240,9 +240,22 @@ h2.title em{font-style:normal;color:var(--gold)}
   margin-top:26px;max-width:46ch;color:#B7B6BC;font-size:clamp(14px,1.15vw,15.5px);line-height:1.95;
 }
 .hero-lead strong{color:var(--gray-1);font-weight:400}
-.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:38px}
+.hero-cta{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:38px}
 .hero-cta .btn{--bh:56px;padding:0 30px}
 .hero-cta .btn-line{--bh:56px}
+.hero-film{
+  display:inline-flex;align-items:center;gap:11px;padding:0 6px;min-height:56px;
+  font-size:12.5px;letter-spacing:.1em;color:var(--gold-2);transition:color .4s var(--ease);
+}
+.hero-film i{
+  flex:none;display:grid;place-items:center;width:32px;height:32px;border-radius:50%;
+  border:1px solid var(--gold-line);font-style:normal;font-size:11px;line-height:1;color:var(--gold);
+  transition:background .4s var(--ease),border-color .4s var(--ease),transform .4s var(--ease);
+}
+.hero-film span{display:block;line-height:1.3}
+.hero-film span small{display:block;margin-top:3px;font-size:10.5px;letter-spacing:.02em;color:var(--gray-3)}
+.hero-film:hover{color:var(--white)}
+.hero-film:hover i{background:rgba(212,175,55,.14);border-color:rgba(212,175,55,.7);transform:scale(1.06)}
 .hero-meta{
   display:flex;flex-wrap:wrap;gap:0;margin-top:clamp(44px,6vh,64px);
   border-top:1px solid rgba(255,255,255,.1);padding-top:24px;max-width:620px;
@@ -755,6 +768,7 @@ h2.title em{font-style:normal;color:var(--gold)}
   .hero-cta{gap:8px;margin-top:24px}
   .hero-cta .btn{--bh:50px;flex:1 1 100%;padding:0 20px;font-size:13px}
   .hero-cta .btn-line{--bh:48px;flex:1 1 100%}
+  .hero-film{min-height:44px;padding:0 2px;font-size:12px}
   .hero-meta{margin-top:26px;padding-top:16px;gap:0}
   .hero-meta li{min-width:0;flex:1 1 33.33%;font-size:10px;padding-right:10px;letter-spacing:.02em}
   .hero-meta li+li{padding-left:10px}
@@ -900,6 +914,10 @@ h2.title em{font-style:normal;color:var(--gold)}
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M6.5 3.5h3l1.5 4-2 1.5a12 12 0 0 0 6 6l1.5-2 4 1.5v3a2 2 0 0 1-2.2 2A17 17 0 0 1 4.5 5.7 2 2 0 0 1 6.5 3.5Z"/></svg>
           전화 상담 010-5839-3017
         </a>
+        <a class="hero-film" href="#showreel" aria-label="브랜드 필름 39초 보기 — 빛을 되돌리는 디테일링">
+          <i aria-hidden="true">▶</i>
+          <span>브랜드 필름 39초<small>빛을 되돌리는 디테일링</small></span>
+        </a>
       </div>
       <ul class="hero-meta reveal reveal-d4">
         <li><b>24H</b>연중무휴 운영</li>
@@ -924,24 +942,24 @@ h2.title em{font-style:normal;color:var(--gold)}
   <div class="wrap">
     <div class="reel-copy">
       <div class="reel-head reveal">
-        <p class="eyebrow">The Film</p>
-        <h2 class="title" id="reel-title">24초로 보는<br><em>곰출장세차의 기준</em></h2>
-        <p class="title-sub">편집 없이 담은 실제 현장의 작업 흐름과, 시공 전후의 도장면 변화를 24초 세로 영상 하나에 담았습니다.</p>
+        <p class="eyebrow">The Brand Film</p>
+        <h2 class="title" id="reel-title">빛을 되돌리는<br><em>디테일링</em></h2>
+        <p class="title-sub">곰출장세차 브랜드 필름 · 39초. 물때와 유막, 미세한 스월까지 고압수로 오염을 먼저 불려낸 뒤 도장면·유리·휠·실내를 소재에 맞게 관리합니다. 실제 시공 차량 7대의 비포 &amp; 애프터를 한 편에 담았습니다.</p>
       </div>
 
       <div class="reel-body reveal reveal-d1">
         <ul class="reel-list">
         <li>
           <span class="rl-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.6l4.4 4.4L19 6.6"/></svg></span>
-          <div><b>실제 시공 차량 4대의 비포 &amp; 애프터</b><small>벤츠 E400 · 제네시스 GV80 · 싼타페 · BMW 840d</small></div>
+          <div><b>실제 시공 차량 7대의 비포 &amp; 애프터</b><small>BMW 420i 그란쿠페 · 제네시스 GV80 · 롤스로이스 스펙터 · BMW 840d 외 3대</small></div>
         </li>
         <li>
           <span class="rl-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.6l4.4 4.4L19 6.6"/></svg></span>
-          <div><b>라보코스메티카 3PH 정밀 케미컬</b><small>도장면 · 유리 · 휠을 부위별로 나눈 이탈리아 프리미엄 케어</small></div>
+          <div><b>유막·워터스팟 → 휠 딥클리닝·드레싱</b><small>고압수로 불려낸 오염을 도장면·유리·휠·실내 소재에 맞춰 관리</small></div>
         </li>
         <li>
           <span class="rl-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.6l4.4 4.4L19 6.6"/></svg></span>
-          <div><b>24시 출장 &amp; 픽업 원스톱</b><small>야간·새벽 예약, 픽업 후 인도까지 한 번에</small></div>
+          <div><b>24시 출장 &amp; 픽업 원스톱</b><small>안양 본점 · 군포 · 의왕 · 과천 / 서울·경기도 전지역</small></div>
         </li>
       </ul>
       <div class="reel-cta">
@@ -953,18 +971,18 @@ h2.title em{font-style:normal;color:var(--gold)}
       </div>
       <p class="reel-note">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5v5h3.4L12 18.4V5.6L7.4 9.5H4Z"/><path d="M15.6 9a4 4 0 0 1 0 6M18 6.6a7.4 7.4 0 0 1 0 10.8"/></svg>
-        재생 버튼을 누르면 현장 사운드와 함께 감상하실 수 있습니다.
+        재생 버튼을 누르면 현장 사운드와 함께 39초 브랜드 필름이 재생됩니다.
       </p>
       </div>
     </div>
 
     <div class="reel-stage reveal reveal-d2">
-      <div class="reel-topline"><i>Promo Film</i><span>00:24 · 9:16</span></div>
+      <div class="reel-topline"><i>Brand Film</i><span>00:39 · 9:16</span></div>
       <div class="reel-frame">
-        <video controls playsinline preload="metadata" poster="assets/promo-poster.jpg" width="1080" height="1920"
-               aria-label="곰출장세차 픽업세차 디테일링 본점 홍보 영상 — 실제 시공 차량 비포·애프터, 24초">
-          <source src="assets/promo-shorts.mp4" type="video/mp4">
-          브라우저가 동영상을 지원하지 않습니다. <a href="assets/promo-shorts.mp4">영상 파일 내려받기</a>
+        <video controls playsinline preload="metadata" poster="assets/brand-film-v2-poster.jpg" width="1080" height="1920"
+               aria-label="빛을 되돌리는 디테일링 — 곰출장세차 픽업세차 브랜드 필름, 실제 시공 차량 7대의 비포·애프터 39초">
+          <source src="assets/brand-film-v2.mp4" type="video/mp4">
+          브라우저가 동영상을 지원하지 않습니다. <a href="assets/brand-film-v2.mp4">영상 파일 내려받기</a>
         </video>
       </div>
       <p class="reel-cap"><span>Gom Detailing Studio</span><span>Anyang · 24H</span></p>
@@ -1515,12 +1533,12 @@ h2.title em{font-style:normal;color:var(--gold)}
 {
   "@context":"https://schema.org",
   "@type":"VideoObject",
-  "name":"곰출장세차 홍보 영상 — 실제 시공 비포 & 애프터 24초",
-  "description":"벤츠 E400·제네시스 GV80·싼타페·BMW 840d 실제 시공 차량의 비포·애프터와 라보코스메티카 3PH 시공 과정을 담은 세로형 숏츠 영상.",
-  "thumbnailUrl":"https://leehongseok2024-png.github.io/gom-carwash/assets/promo-poster.jpg",
-  "contentUrl":"https://leehongseok2024-png.github.io/gom-carwash/assets/promo-shorts.mp4",
-  "uploadDate":"2026-12-02",
-  "duration":"PT24S",
+  "name":"빛을 되돌리는 디테일링 — 곰출장세차 픽업세차 브랜드 필름",
+  "description":"물때·워터스팟 제거와 휠 딥클리닝·드레싱, 도장면 광택 복원까지. BMW 420i 그란쿠페·제네시스 GV80·롤스로이스 스펙터·제네시스 G80·BMW 840d·벤츠 E400·테슬라 모델 3 실제 시공 차량 7대의 비포·애프터를 담은 39초 세로형 브랜드 필름.",
+  "thumbnailUrl":"https://leehongseok2024-png.github.io/gom-carwash/assets/brand-film-v2-poster.jpg",
+  "contentUrl":"https://leehongseok2024-png.github.io/gom-carwash/assets/brand-film-v2.mp4",
+  "uploadDate":"2026-12-06",
+  "duration":"PT39S",
   "width":1080,
   "height":1920
 }
