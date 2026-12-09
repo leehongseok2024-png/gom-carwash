@@ -304,17 +304,65 @@ h2.title em{font-style:normal;color:var(--gold)}
 .showreel{
   position:relative;overflow:hidden;
   background:
-    radial-gradient(62% 72% at 84% 46%,rgba(212,175,55,.085),transparent 70%),
+    radial-gradient(58% 58% at 84% 26%,rgba(212,175,55,.095),transparent 70%),
+    radial-gradient(46% 46% at 4% 88%,rgba(212,175,55,.035),transparent 70%),
     linear-gradient(180deg,rgba(255,255,255,.016),transparent 42%);
   border-bottom:1px solid rgba(255,255,255,.06);
 }
-.showreel .wrap{
-  display:grid;grid-template-columns:minmax(0,1fr) minmax(0,clamp(280px,30vw,368px));
-  align-items:center;column-gap:clamp(36px,6vw,88px);
+.reel-head{max-width:min(100%,720px)}
+.reel-head .title-sub{max-width:60ch}
+
+/* --- main 16:9 cinema screen --- */
+.reel-screen{position:relative;margin-top:clamp(30px,3.6vw,48px)}
+.reel-screen-frame{
+  position:relative;padding:clamp(6px,1vw,11px);border:1px solid rgba(212,175,55,.34);border-radius:3px;
+  background:linear-gradient(158deg,rgba(212,175,55,.15),rgba(255,255,255,.02) 44%,rgba(212,175,55,.07));
+  box-shadow:0 64px 130px -62px rgba(0,0,0,1),0 0 110px -46px rgba(212,175,55,.45);
+  transition:border-color .6s var(--ease),box-shadow .6s var(--ease);
 }
-.reel-copy{min-width:0}
-.reel-body{margin-top:clamp(26px,3vw,36px)}
-.reel-stage{position:relative;justify-self:end;width:100%;max-width:368px}
+.reel-screen-frame::before{
+  content:"";position:absolute;inset:3px;border:1px solid rgba(212,175,55,.14);border-radius:2px;
+  pointer-events:none;z-index:2;
+}
+.reel-screen-frame video{
+  display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;
+  background:#000;border-radius:2px;
+}
+.reel-screen-frame:hover{border-color:rgba(212,175,55,.58);box-shadow:0 70px 140px -62px rgba(0,0,0,1),0 0 130px -44px rgba(212,175,55,.55)}
+.reel-play{
+  position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:3;
+  display:inline-flex;align-items:center;gap:14px;padding:10px 26px 10px 10px;border-radius:100px;
+  background:rgba(9,9,11,.5);backdrop-filter:blur(12px) saturate(130%);
+  border:1px solid rgba(212,175,55,.46);color:var(--gold-2);text-align:left;
+  box-shadow:0 22px 50px -26px rgba(0,0,0,.95),0 0 40px -18px rgba(212,175,55,.5);
+  transition:opacity .55s var(--ease),transform .55s var(--ease),background .4s var(--ease),border-color .4s var(--ease);
+}
+.reel-play i{
+  flex:none;display:grid;place-items:center;width:46px;height:46px;border-radius:50%;
+  background:linear-gradient(160deg,#F4E3A6,var(--gold) 62%,#B8942D);color:#0B0B0E;
+  box-shadow:0 0 0 1px rgba(255,255,255,.16) inset;
+}
+.reel-play i svg{width:20px;height:20px;margin-left:2px}
+.reel-play span{
+  display:block;font-family:var(--serif);font-size:12px;line-height:1.35;letter-spacing:.26em;text-transform:uppercase;
+}
+.reel-play span small{display:block;margin-top:5px;font-family:var(--sans);font-size:10px;letter-spacing:.14em;color:rgba(246,244,239,.62);text-transform:none}
+.reel-play:hover{background:rgba(9,9,11,.66);border-color:rgba(212,175,55,.75);transform:translate(-50%,-50%) scale(1.03)}
+.reel-screen.is-playing .reel-play{opacity:0;pointer-events:none;transform:translate(-50%,-50%) scale(.94)}
+.reel-screen-cap{
+  display:flex;justify-content:space-between;align-items:center;gap:10px 20px;flex-wrap:wrap;
+  margin-top:18px;font-family:var(--serif);font-size:10.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--gray-3);
+}
+.reel-screen-cap span{display:inline-flex;align-items:center;gap:10px}
+.reel-screen-cap i{font-style:normal;color:rgba(212,175,55,.72)}
+.reel-screen-cap .dot{display:inline-block;width:3px;height:3px;border-radius:50%;background:rgba(212,175,55,.55)}
+
+.reel-lower{
+  display:grid;grid-template-columns:minmax(0,1fr) minmax(0,clamp(206px,17vw,226px));
+  align-items:start;column-gap:clamp(34px,6vw,84px);margin-top:clamp(38px,5vw,64px);
+}
+.reel-body{min-width:0}
+.reel-stage{position:relative;justify-self:end;width:100%;max-width:226px}
 .reel-topline{
   display:flex;align-items:center;justify-content:space-between;gap:12px;
   margin-bottom:14px;font-size:9.5px;letter-spacing:.26em;text-transform:uppercase;color:var(--gray-3);
@@ -339,8 +387,9 @@ h2.title em{font-style:normal;color:var(--gold)}
 .reel-frame:hover{border-color:rgba(212,175,55,.6);box-shadow:0 50px 100px -52px rgba(0,0,0,1),0 0 84px -32px rgba(212,175,55,.5)}
 .reel-cap{
   display:flex;justify-content:space-between;gap:14px;margin-top:14px;
-  font-family:var(--serif);font-size:10px;letter-spacing:.24em;text-transform:uppercase;color:var(--gray-3);
+  font-family:var(--serif);font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--gray-3);
 }
+.reel-cap span{white-space:nowrap}
 .reel-cap span:last-child{color:rgba(212,175,55,.65)}
 .reel-list{margin-top:0;border-top:1px solid var(--line)}
 .reel-list li{display:flex;gap:16px;align-items:flex-start;padding:16px 0;border-bottom:1px solid var(--line)}
@@ -349,7 +398,7 @@ h2.title em{font-style:normal;color:var(--gold)}
   border:1px solid rgba(212,175,55,.32);background:rgba(212,175,55,.07);
 }
 .reel-list .rl-ico svg{width:12px;height:12px;stroke:var(--gold);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-.reel-list b{display:block;font-family:var(--serif-kr);font-weight:400;font-size:14.5px;color:var(--white);line-height:1.6;letter-spacing:-.01em}
+.reel-list b{display:block;font-family:var(--serif-kr);font-weight:400;font-size:14.5px;color:var(--white);line-height:1.6;letter-spacing:-.01em;padding-right:6px}
 .reel-list small{display:block;margin-top:4px;font-size:11.5px;color:var(--gray-3);letter-spacing:.01em;line-height:1.65}
 .reel-cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
 .reel-cta .btn{--bh:46px;padding:0 20px;font-size:12.5px}
@@ -743,13 +792,9 @@ h2.title em{font-style:normal;color:var(--gold)}
   .options{grid-template-columns:1fr;gap:24px}
 }
 @media (max-width:900px){
-  .showreel .wrap{
-    grid-template-columns:1fr;row-gap:30px;
-  }
-  .reel-copy{display:contents}
-  .reel-head{order:1}
-  .reel-stage{order:2;justify-self:center;max-width:min(340px,78vw)}
-  .reel-body{order:3;max-width:640px;margin-top:0}
+  .reel-lower{grid-template-columns:1fr;row-gap:36px;margin-top:38px}
+  .reel-stage{justify-self:center;max-width:min(280px,68vw)}
+  .reel-body{max-width:660px}
   .statement .wrap{grid-template-columns:1fr;gap:36px}
   .process .wrap{grid-template-columns:1fr;gap:36px}
   .process-visual{order:2;max-width:520px;margin-inline:auto;width:100%}
@@ -790,6 +835,19 @@ h2.title em{font-style:normal;color:var(--gold)}
   .scroll-cue{display:none}
 
   .section{padding-block:clamp(64px,13vw,90px)}
+  .reel-screen{margin-top:26px;margin-inline:calc(var(--pad) * -1)}
+  .reel-screen-frame{padding:0;border-inline:0;border-radius:0;box-shadow:0 40px 80px -46px rgba(0,0,0,.95),0 0 70px -40px rgba(212,175,55,.4)}
+  .reel-screen-frame::before{display:none}
+  .reel-screen-cap{padding-inline:var(--pad);margin-top:14px;font-size:9.5px;letter-spacing:.18em}
+  .reel-lower{margin-top:34px;row-gap:30px}
+  .reel-play{padding:8px 18px 8px 8px;gap:11px}
+  .reel-play i{width:40px;height:40px}
+  .reel-play i svg{width:17px;height:17px}
+  .reel-play span{font-size:10.5px;letter-spacing:.2em}
+  .reel-play span small{font-size:9.5px;margin-top:4px}
+  .reel-screen-cap span:last-child{display:none}
+  .reel-note{align-items:flex-start}
+  .reel-note svg{margin-top:3px}
   .cards{grid-template-columns:1fr;gap:10px}
   .card{display:grid;grid-template-columns:auto 1fr;gap:6px 18px;padding:24px 22px;align-items:start}
   .card-ico{margin-bottom:0;width:40px;height:40px;grid-row:1/span 2}
@@ -931,9 +989,9 @@ h2.title em{font-style:normal;color:var(--gold)}
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M6.5 3.5h3l1.5 4-2 1.5a12 12 0 0 0 6 6l1.5-2 4 1.5v3a2 2 0 0 1-2.2 2A17 17 0 0 1 4.5 5.7 2 2 0 0 1 6.5 3.5Z"/></svg>
           전화 상담 010-5839-3017
         </a>
-        <a class="hero-film" href="#showreel" aria-label="브랜드 필름 39초 보기 — 빛을 되돌리는 디테일링">
+        <a class="hero-film" href="#showreel" aria-label="브랜드 필름 48초 보기 — 빛을 되돌리는 디테일링">
           <i aria-hidden="true">▶</i>
-          <span>브랜드 필름 39초<small>빛을 되돌리는 디테일링</small></span>
+          <span>브랜드 필름 48초<small>빛을 되돌리는 디테일링 · 16:9</small></span>
         </a>
       </div>
       <ul class="hero-meta reveal reveal-d4">
@@ -957,26 +1015,48 @@ h2.title em{font-style:normal;color:var(--gold)}
 <!-- ================= SHOWREEL ================= -->
 <section class="section showreel" id="showreel" aria-labelledby="reel-title">
   <div class="wrap">
-    <div class="reel-copy">
-      <div class="reel-head reveal">
-        <p class="eyebrow">The Brand Film</p>
-        <h2 class="title" id="reel-title">빛을 되돌리는<br><em>디테일링</em></h2>
-        <p class="title-sub">곰출장세차 브랜드 필름 · 39초. 물때와 유막, 미세한 스월까지 고압수로 오염을 먼저 불려낸 뒤 도장면·유리·휠·실내를 소재에 맞게 관리합니다. 실제 시공 차량 7대의 비포 &amp; 애프터를 한 편에 담았습니다.</p>
-      </div>
+    <div class="reel-head reveal">
+      <p class="eyebrow">The Brand Film</p>
+      <h2 class="title" id="reel-title">빛을 되돌리는<br><em>디테일링</em></h2>
+      <p class="title-sub">곰출장세차 픽업세차 디테일링 브랜드 필름 · 48초. 비딩(beading)으로 맺히는 발수 코팅부터 고압수·스노우폼 예비 세척, 3PH 케미컬의 알칼리·산성·중성 단계, FLEX 3스텝 광택까지 — 한 편의 필름에 작업의 순서를 그대로 담았습니다.</p>
+    </div>
 
-      <div class="reel-body reveal reveal-d1">
+    <figure class="reel-screen reveal reveal-d1">
+      <div class="reel-screen-frame">
+        <video id="brandFilm" controls playsinline preload="metadata" poster="assets/brand-film-16x9-poster.jpg" width="1280" height="720"
+               aria-label="빛을 되돌리는 디테일링 — 곰출장세차 픽업세차 디테일링 16:9 브랜드 필름, 비딩·고압수·3PH 케미컬·3스텝 광택 48초">
+          <source src="assets/brand-film-16x9.mp4" type="video/mp4">
+          브라우저가 동영상을 지원하지 않습니다. <a href="assets/brand-film-16x9.mp4">영상 파일 내려받기</a>
+        </video>
+        <button class="reel-play" type="button" data-film-play aria-label="브랜드 필름 48초 재생">
+          <i aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.4 5.4 18.2 12 8.4 18.6V5.4Z" fill="currentColor"/></svg></i>
+          <span>Play Film<small>00:48 · 16:9</small></span>
+        </button>
+      </div>
+      <figcaption class="reel-screen-cap">
+        <span><i>Gom Detailing Studio</i><em class="dot"></em>Brand Film 2026</span>
+        <span>Anyang HQ<em class="dot"></em>Seoul / Gyeonggi</span>
+      </figcaption>
+    </figure>
+
+    <div class="reel-lower">
+      <div class="reel-body reveal">
         <ul class="reel-list">
         <li>
           <span class="rl-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.6l4.4 4.4L19 6.6"/></svg></span>
-          <div><b>실제 시공 차량 7대의 비포 &amp; 애프터</b><small>BMW 420i 그란쿠페 · 제네시스 GV80 · 롤스로이스 스펙터 · BMW 840d 외 3대</small></div>
+          <div><b>필름에 담긴 실제 시공 차량</b><small>제네시스 G90 · BMW 620d GT · 아반떼 — 모델이 달라도 같은 기준으로</small></div>
         </li>
         <li>
           <span class="rl-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.6l4.4 4.4L19 6.6"/></svg></span>
-          <div><b>유막·워터스팟 → 휠 딥클리닝·드레싱</b><small>고압수로 불려낸 오염을 도장면·유리·휠·실내 소재에 맞춰 관리</small></div>
+          <div><b>비딩으로 맺히는 발수 · 유리막 코팅</b><small>물방울이 동글게 맺히는 비딩(beading)까지 도장면 위에서 직접 확인합니다</small></div>
         </li>
         <li>
           <span class="rl-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.6l4.4 4.4L19 6.6"/></svg></span>
-          <div><b>24시 출장 &amp; 픽업 원스톱</b><small>안양 본점 · 군포 · 의왕 · 과천 / 서울·경기도 전지역</small></div>
+          <div><b>고압수 → 스노우폼 → 3PH 알칼리·산성·중성</b><small>오염의 성질에 맞춰 단계를 나눈 예비 세척과 이탈리아 라보코스메티카 3PH 케미컬</small></div>
+        </li>
+        <li>
+          <span class="rl-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.6l4.4 4.4L19 6.6"/></svg></span>
+          <div><b>FLEX 3스텝 광택 &amp; 무료 픽업·딜리버리</b><small>한 대, 한 대 손으로 하는 작업 / 안양 본점 · 군포 · 의왕 · 과천, 서울·경기도 전지역</small></div>
         </li>
       </ul>
       <div class="reel-cta">
@@ -988,21 +1068,21 @@ h2.title em{font-style:normal;color:var(--gold)}
       </div>
       <p class="reel-note">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5v5h3.4L12 18.4V5.6L7.4 9.5H4Z"/><path d="M15.6 9a4 4 0 0 1 0 6M18 6.6a7.4 7.4 0 0 1 0 10.8"/></svg>
-        재생 버튼을 누르면 현장 사운드와 함께 39초 브랜드 필름이 재생됩니다.
+        재생 버튼을 누르면 현장 사운드와 함께 48초 브랜드 필름이 재생됩니다.
       </p>
       </div>
-    </div>
 
-    <div class="reel-stage reveal reveal-d2">
-      <div class="reel-topline"><i>Brand Film</i><span>00:39 · 9:16</span></div>
-      <div class="reel-frame">
-        <video controls playsinline preload="metadata" poster="assets/brand-film-v2-poster.jpg" width="1080" height="1920"
-               aria-label="빛을 되돌리는 디테일링 — 곰출장세차 픽업세차 브랜드 필름, 실제 시공 차량 7대의 비포·애프터 39초">
-          <source src="assets/brand-film-v2.mp4" type="video/mp4">
-          브라우저가 동영상을 지원하지 않습니다. <a href="assets/brand-film-v2.mp4">영상 파일 내려받기</a>
-        </video>
+      <div class="reel-stage reveal reveal-d1">
+        <div class="reel-topline"><i>Vertical Cut</i><span>00:39 · 9:16</span></div>
+        <div class="reel-frame">
+          <video controls playsinline preload="none" poster="assets/brand-film-v2-poster.jpg" width="1080" height="1920"
+                 aria-label="빛을 되돌리는 디테일링 — 곰출장세차 픽업세차 브랜드 필름 세로형 39초, 실제 시공 차량 비포·애프터">
+            <source src="assets/brand-film-v2.mp4" type="video/mp4">
+            브라우저가 동영상을 지원하지 않습니다. <a href="assets/brand-film-v2.mp4">영상 파일 내려받기</a>
+          </video>
+        </div>
+        <p class="reel-cap"><span>Shorts · Reels</span><span>9:16</span></p>
       </div>
-      <p class="reel-cap"><span>Gom Detailing Studio</span><span>Anyang · 24H</span></p>
     </div>
   </div>
 </section>
@@ -1653,14 +1733,14 @@ h2.title em{font-style:normal;color:var(--gold)}
 {
   "@context":"https://schema.org",
   "@type":"VideoObject",
-  "name":"빛을 되돌리는 디테일링 — 곰출장세차 픽업세차 브랜드 필름",
-  "description":"물때·워터스팟 제거와 휠 딥클리닝·드레싱, 도장면 광택 복원까지. BMW 420i 그란쿠페·제네시스 GV80·롤스로이스 스펙터·제네시스 G80·BMW 840d·벤츠 E400·테슬라 모델 3 실제 시공 차량 7대의 비포·애프터를 담은 39초 세로형 브랜드 필름.",
-  "thumbnailUrl":"https://leehongseok2024-png.github.io/gom-carwash/assets/brand-film-v2-poster.jpg",
-  "contentUrl":"https://leehongseok2024-png.github.io/gom-carwash/assets/brand-film-v2.mp4",
-  "uploadDate":"2026-12-06",
-  "duration":"PT39S",
-  "width":1080,
-  "height":1920
+  "name":"빛을 되돌리는 디테일링 — 곰출장세차 픽업세차 디테일링 브랜드 필름",
+  "description":"비딩(beading)으로 맺히는 발수 코팅, 고압수·스노우폼 예비 세척, 라보코스메티카 3PH 알칼리·산성·중성 케미컬, FLEX 3스텝 광택, 무료 픽업·딜리버리까지. 곰출장세차 픽업세차 디테일링의 16:9 브랜드 필름 48초.",
+  "thumbnailUrl":"https://leehongseok2024-png.github.io/gom-carwash/assets/brand-film-16x9-poster.jpg",
+  "contentUrl":"https://leehongseok2024-png.github.io/gom-carwash/assets/brand-film-16x9.mp4",
+  "uploadDate":"2026-12-09",
+  "duration":"PT48S",
+  "width":1280,
+  "height":720
 }
 </script>
 
@@ -1758,6 +1838,24 @@ h2.title em{font-style:normal;color:var(--gold)}
     });
   }
   Array.prototype.forEach.call(document.querySelectorAll('.cmp'), initCmp);
+
+  /* ---------- showreel film play button ---------- */
+  Array.prototype.forEach.call(document.querySelectorAll('[data-film-play]'), function(btn){
+    var screen = btn.closest('.reel-screen');
+    var video = screen ? screen.querySelector('video') : null;
+    if (!video) return;
+    var sync = function(){ screen.classList.toggle('is-playing', !video.paused && !video.ended); };
+    btn.addEventListener('click', function(){
+      if (video.paused || video.ended){
+        var p = video.play();
+        if (p && p.catch) p.catch(function(){ screen.classList.remove('is-playing'); });
+      } else {
+        video.pause();
+      }
+    });
+    ['play','pause','ended'].forEach(function(ev){ video.addEventListener(ev, sync); });
+    sync();
+  });
 
   /* tabs */
 

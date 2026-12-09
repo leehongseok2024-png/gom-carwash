@@ -21,7 +21,9 @@
 │  ├─ g90-bonnet.jpg       제네시스 G90 도장면 발수코팅 후 보닛 반사 (실제 시공, 1600×900)
 │  ├─ ba-avante-cn7-*.jpg  더 뉴 아반떼(CN7) 화이트 픽업 프리미엄 패키지 전면·후면 비포·애프터 (실제 시공, 1200×900)
 │  ├─ detail-side.jpg      이용 안내 섹션 (스튜디오 디테일 클로즈업, 1000×1250)
-│  ├─ brand-film-v2.mp4    브랜드 필름 v2 (1080×1920 세로, 39초, H.264/AAC, 약 13MB, faststart)
+│  ├─ brand-film-16x9.mp4  브랜드 필름 메인 (1280×720 가로 16:9, 48초, H.264/AAC, 약 10MB) — 쇼릴 메인
+│  ├─ brand-film-16x9-poster.jpg  브랜드 필름 메인 포스터 = 34.5초 「표면은 거짓말하지 않습니다」 (1600×900)
+│  ├─ brand-film-v2.mp4    브랜드 필름 v2 (1080×1920 세로, 39초, H.264/AAC, 약 13MB, faststart) — 쇼릴 세로 컷
 │  ├─ brand-film-v2-poster.jpg  브랜드 필름 포스터 = AFTER 장면 (1080×1920)
 │  ├─ brand-film-v2-cover-4x5.jpg  브랜드 필름 SNS 커버 (1080×1350, 페이지에는 미표시·인스타/클립 공용 보관)
 │  ├─ promo-shorts.mp4     이전 홍보 숏츠 v1 (1080×1920, 24초, 약 13MB — 현재 미사용·보관용)
@@ -55,5 +57,6 @@ GitHub Pages(저장소 `leehongseok2024-png/gom-carwash`, `main` 브랜치 루�
 - 폰트(Pretendard, Noto Sans/Serif KR, Cormorant Garamond)는 CDN에서 불러옵니다. 네트워크가 없으면 시스템 폰트로 대체됩니다.
 - 비포/애프터 슬라이더는 마우스 드래그, 터치, 키보드(←/→, Home/End)로 조작할 수 있습니다.
 - 모바일 하단 고정 바(전화·예약)는 760px 이하에서 표시됩니다.
-- 쇼릴(`<section id="showreel">`)에는 브랜드 필름 v2 「빛을 되돌리는 디테일링」이 네이티브 플레이어(controls, playsinline, preload="metadata")로 들어가 있습니다. 음소거를 강제하지 않아 재생 버튼을 누르면 소리와 함께 재생됩니다. 영상을 교체할 때는 `assets/brand-film-v2.mp4`와 포스터 `assets/brand-film-v2-poster.jpg`를 같은 이름으로 바꾸면 됩니다(세로 9:16 권장). 히어로의 「브랜드 필름 39초」 버튼도 같은 섹션으로 연결됩니다.
+- 쇼릴(`<section id="showreel">`)은 16:9 브랜드 필름 「빛을 되돌리는 디테일링」 48초를 메인 시네마 스크린으로 크게 배치하고, 그 아래 오른쪽에 세로 숏츠용 컷(v2 · 39초)을 함께 두었습니다. 메인·세로 모두 네이티브 플레이어(controls, playsinline)이며, 메인은 중앙의 「PLAY FILM」 버튼으로도 재생됩니다(JS가 없으면 네이티브 컨트롤로 재생). 메인 영상을 교체할 때는 `assets/brand-film-16x9.mp4`와 포스터 `assets/brand-film-16x9-poster.jpg`를 같은 이름으로 바꾸면 됩니다(16:9 권장). 히어로의 「브랜드 필름 48초」 버튼도 같은 섹션으로 연결됩니다.
+- 브랜드 필름 메인은 마스터(1920×1080, 48.00초)에서 만든 1280×720 경량본(약 10MB)을 사용합니다. 1080p 원본(43MB)은 저장소에 넣지 않았습니다.
 - 브랜드 필름 v2는 마스터(1080×1920, 39.27초)에서 CRF 24 · 2.4Mbps · AAC 160k · faststart로 웹 최적화했습니다(13MB). 원본 마스터와 업로드용 고화질본은 저장소에 넣지 않았습니다.
