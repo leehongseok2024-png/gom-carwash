@@ -160,19 +160,18 @@ legend{padding:0}
   background:rgba(212,175,55,.06);
 }
 .hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(30px,4vw,60px);align-items:center}
-.hero-visual{position:relative;padding:7px;border:1px solid rgba(212,175,55,.3);background:rgba(255,255,255,.025)}
+.hero-visual{position:relative;padding:7px 7px 0;border:1px solid rgba(212,175,55,.3);background:rgba(255,255,255,.025)}
 .hero-visual::after{
   content:"";position:absolute;left:-1px;top:-1px;width:54px;height:2px;
   background:linear-gradient(90deg,var(--gold),transparent);
 }
 .hero-visual img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;filter:saturate(.98) contrast(1.02)}
 .hero-visual figcaption{
-  position:absolute;left:7px;right:7px;bottom:7px;padding:26px 12px 10px;
-  display:flex;justify-content:space-between;align-items:baseline;gap:10px;
-  background:linear-gradient(180deg,transparent,rgba(9,9,11,.92));
+  display:flex;justify-content:space-between;align-items:baseline;gap:12px;
+  padding:11px 3px 12px;
 }
-.hero-visual figcaption b{font-family:var(--serif);font-weight:400;font-size:9px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold-2)}
-.hero-visual figcaption span{font-size:10.5px;color:var(--gray-1);letter-spacing:-.01em}
+.hero-visual figcaption b{font-family:var(--serif);font-weight:400;font-size:9px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);white-space:nowrap}
+.hero-visual figcaption span{font-size:10.5px;color:var(--gray-2);letter-spacing:-.01em;text-align:right}
 
 /* =========================================================
    3. BOOKING CARD
